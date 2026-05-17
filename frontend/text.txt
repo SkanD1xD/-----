@@ -1,0 +1,9 @@
+Администратор:	admin@sporthub.ru / admin123
+Тренер:	trainer@sporthub.ru	/ trainer123
+
+cd C:\projects\sporthub\backend
+venv\Scripts\activate
+python run.py
+
+cd C:\projects\sporthub\frontend
+npm run dev
